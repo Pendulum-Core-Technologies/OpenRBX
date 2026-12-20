@@ -8,7 +8,7 @@ We've decided to release a fully gutted version of V5 (the leaked build) with so
 ***You need RXX to load this build into your game. You also need to be in RetroStudio: Studio.***
 
 ```luau
-loadstring(game:HttpGet 'https://raw.githubusercontent.com/Pendulum-Core-Technologies/RXX/refs/heads/main/Script/Loader.lua')()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Pendulum-Core-Technologies/RXX/refs/heads/main/Script/Loader.lua"))()
 ```
 
 ## Setup
