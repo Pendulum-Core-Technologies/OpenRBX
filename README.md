@@ -4,7 +4,7 @@
 **You may have seen people talking about sharing the RBXTest source code, which is currently severely outdated.
 We've decided to release a fully gutted version of V5 (the leaked build) with some stuff missing, to combat things such as threats made on us like "leaking the source code" and so on.**
 
-**Rename ui.raw to game.raw and put it in Workspace inside ofmyour exploit.**
+**Rename ui.raw to game.raw and put it in Workspace inside of your exploit.**
 
 ## Requirements
 ***You need RXX to load this build into your game. You also need to be in RetroStudio: Studio.***
